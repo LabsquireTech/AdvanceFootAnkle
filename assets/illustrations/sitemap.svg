@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Site map illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1faea"/><stop offset="1" stop-color="#dff1f6"/></linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1d2b2c" flood-opacity=".14"/></filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="160" cy="140" r="200" fill="#70c5df" opacity=".18"/>
+  <circle cx="1060" cy="680" r="230" fill="#81d300" opacity=".13"/>
+  <g fill="none" stroke="#308fa9" stroke-opacity=".45" stroke-width="5" stroke-linecap="round">
+    <path d="M600 210 V290 M600 290 H260 V370 M600 290 H940 V370 M600 290 V370"/>
+    <path d="M260 450 V520 H180 V580 M260 520 H340 V580 M600 450 V580 M940 450 V520 H860 V580 M940 520 H1020 V580"/>
+  </g>
+  <g filter="url(#soft)">
+    <rect x="490" y="130" width="220" height="84" rx="24" fill="#1d2b2c"/>
+    <rect x="160" y="370" width="200" height="80" rx="22" fill="#fff"/><rect x="500" y="370" width="200" height="80" rx="22" fill="#fff"/><rect x="840" y="370" width="200" height="80" rx="22" fill="#fff"/>
+    <g fill="#fff"><rect x="120" y="580" width="120" height="64" rx="18"/><rect x="280" y="580" width="120" height="64" rx="18"/><rect x="540" y="580" width="120" height="64" rx="18"/><rect x="800" y="580" width="120" height="64" rx="18"/><rect x="960" y="580" width="120" height="64" rx="18"/></g>
+  </g>
+  <circle cx="540" cy="172" r="14" fill="#81d300"/><rect x="570" y="162" width="110" height="20" rx="10" fill="#fff" opacity=".85"/>
+  <g fill="#70c5df"><circle cx="196" cy="410" r="13"/><circle cx="536" cy="410" r="13"/><circle cx="876" cy="410" r="13"/></g>
+  <g fill="#e3ecea"><rect x="222" y="401" width="110" height="18" rx="9"/><rect x="562" y="401" width="110" height="18" rx="9"/><rect x="902" y="401" width="110" height="18" rx="9"/>
+    <rect x="145" y="603" width="70" height="16" rx="8"/><rect x="305" y="603" width="70" height="16" rx="8"/><rect x="565" y="603" width="70" height="16" rx="8"/><rect x="825" y="603" width="70" height="16" rx="8"/><rect x="985" y="603" width="70" height="16" rx="8"/></g>
+</svg>

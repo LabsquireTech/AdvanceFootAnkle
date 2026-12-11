@@ -1,0 +1,12 @@
+# Reference printout of the original website (not part of the site)
+Advanced Foot & Ankle Care Specialists - Podiatrist*.pdf
+
+# OS / editor clutter
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Netlify local state
+.netlify/

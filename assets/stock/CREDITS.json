@@ -1,0 +1,92 @@
+[
+ {
+  "file": "assets/stock/microcurrent-therapy.jpg",
+  "source": "Unsplash (free license, unsplash.com/license)",
+  "image_url": "https://images.unsplash.com/photo-1768508236664-3f294aaf7d41",
+  "description": "Close-up of a person receiving treatment on their heel",
+  "size": [
+   1400,
+   788
+  ]
+ },
+ {
+  "file": "assets/stock/foot-exam-gloves.jpg",
+  "source": "Unsplash (free license, unsplash.com/license)",
+  "image_url": "https://images.unsplash.com/photo-1545463913-5083aa7359a6",
+  "description": "person massaging other person's foot",
+  "size": [
+   1400,
+   1125
+  ]
+ },
+ {
+  "file": "assets/stock/doctor-examining-foot.jpg",
+  "source": "Unsplash (free license, unsplash.com/license)",
+  "image_url": "https://images.unsplash.com/photo-1758654859934-2a03792260a0",
+  "description": "Doctor examining a patient's foot and ankle",
+  "size": [
+   1400,
+   2012
+  ]
+ },
+ {
+  "file": "assets/stock/foot-anatomy-drawing.jpg",
+  "source": "Unsplash (free license, unsplash.com/license)",
+  "image_url": "https://images.unsplash.com/photo-1716996642157-a536abc8ec5b",
+  "description": "Anatomical study of the human foot from multiple angles",
+  "size": [
+   1400,
+   2002
+  ]
+ },
+ {
+  "file": "assets/stock/doctor-consultation.jpg",
+  "source": "Unsplash (free license, unsplash.com/license)",
+  "image_url": "https://images.unsplash.com/photo-1631217868264-e5b90bb7e133",
+  "description": "A smiling doctor in a white coat talking to a patient in a clinic",
+  "size": [
+   1400,
+   912
+  ]
+ },
+ {
+  "file": "assets/stock/happy-patient.jpg",
+  "source": "Unsplash (free license, unsplash.com/license)",
+  "image_url": "https://images.unsplash.com/photo-1765896387387-0538bc9f997e",
+  "description": "Nurse smiling with elderly patient in room",
+  "size": [
+   1400,
+   990
+  ]
+ },
+ {
+  "file": "assets/stock/patient-forms.jpg",
+  "source": "Unsplash (free license, unsplash.com/license)",
+  "image_url": "https://images.unsplash.com/photo-1758691461990-03b49d969495",
+  "description": "Doctor writing on a patient's chart",
+  "size": [
+   1400,
+   788
+  ]
+ },
+ {
+  "file": "assets/stock/medical-records.jpg",
+  "source": "Unsplash (free license, unsplash.com/license)",
+  "image_url": "https://images.unsplash.com/photo-1652787542567-f86c0b4c0269",
+  "description": "a notebook with a stethoscope on top of it next to a laptop",
+  "size": [
+   1400,
+   933
+  ]
+ },
+ {
+  "file": "assets/stock/foot-xray.jpg",
+  "source": "Unsplash (free license, unsplash.com/license)",
+  "image_url": "https://images.unsplash.com/photo-1763198302090-76a6ca09ebd3",
+  "description": "X-ray of human feet against a black background",
+  "size": [
+   1400,
+   788
+  ]
+ }
+]
